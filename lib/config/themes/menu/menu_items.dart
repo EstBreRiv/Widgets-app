@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:flutter/widgets.dart';
 
 class MenuItems {
   final String title;
@@ -23,7 +22,7 @@ const appMenuItems = <MenuItems>[
     icon: Icons.smart_button_outlined,
   ),
 
-  
+
   MenuItems(
     title: 'Tarjetas',
     subTile: 'Un contenedor estilizado',
