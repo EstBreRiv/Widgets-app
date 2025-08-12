@@ -43,4 +43,12 @@ const appMenuItems = <MenuItems>[
     link: '/snackbar',
     icon: Icons.settings_applications_sharp,
   ),
+
+
+  MenuItems(
+    title: 'Animated container',
+    subTile: 'Watch animations',
+    link: '/animated',
+    icon: Icons.animation,
+  ),
 ];
