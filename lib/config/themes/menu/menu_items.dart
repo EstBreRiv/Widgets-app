@@ -29,4 +29,11 @@ const appMenuItems = <MenuItems>[
     link: '/cards',
     icon: Icons.credit_card,
   ),
+
+  MenuItems(
+    title: 'Progress Indicators',
+    subTile: 'Indicadores de progreso',
+    link: '/progress',
+    icon: Icons.replay_circle_filled,
+  ),
 ];
