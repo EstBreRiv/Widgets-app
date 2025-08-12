@@ -36,4 +36,11 @@ const appMenuItems = <MenuItems>[
     link: '/progress',
     icon: Icons.replay_circle_filled,
   ),
+
+  MenuItems(
+    title: 'Snack Bars',
+    subTile: 'Snack bars',
+    link: '/snackbar',
+    icon: Icons.settings_applications_sharp,
+  ),
 ];
