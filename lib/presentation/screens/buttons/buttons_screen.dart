@@ -44,7 +44,7 @@ class _ButtonsView extends StatelessWidget {
             alignment: WrapAlignment.center,
             children: [
               ElevatedButton(onPressed: (){}, child: const Text('elevated')),
-              const ElevatedButton(onPressed: null, child: const Text('Elevated button')),
+              ElevatedButton(onPressed: null, child: const Text('Elevated button')),
               ElevatedButton.icon(onPressed: (){}, icon: const Icon(Icons.access_alarm_rounded),
                label: const Text('Elevated Icon')),
 
