@@ -51,4 +51,12 @@ const appMenuItems = <MenuItems>[
     link: '/animated',
     icon: Icons.animation,
   ),
+
+
+  MenuItems(
+    title: 'UI Controls',
+    subTile: 'Control the desing',
+    link: '/uicontrol',
+    icon: Icons.control_camera_rounded,
+  ),
 ];

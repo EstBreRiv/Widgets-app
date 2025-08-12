@@ -33,5 +33,10 @@ final appRouter = GoRouter(
     name: AnimatedScreen.name,
     builder: (context, state) => AnimatedScreen(),
     ),
+
+    GoRoute(path: '/uicontrol',
+    name: UiControlsScreen.name,
+    builder: (context, state) => UiControlsScreen(),
+    ),
   ]
 );

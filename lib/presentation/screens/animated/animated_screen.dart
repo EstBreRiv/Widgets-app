@@ -25,7 +25,6 @@ class _AnimatedScreenState extends State<AnimatedScreen> {
     height = random.nextInt(300) + 50;
     borderRadius = random.nextInt(100) + 10;
     color = Color.fromRGBO(random.nextInt(255),random.nextInt(255) ,random.nextInt(255) ,1 );
-    print(borderRadius);
 
 
     setState(() {
