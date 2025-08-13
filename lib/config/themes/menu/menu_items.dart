@@ -59,4 +59,12 @@ const appMenuItems = <MenuItems>[
     link: '/uicontrol',
     icon: Icons.control_camera_rounded,
   ),
+
+
+  MenuItems(
+    title: 'App Tutorial',
+    subTile: 'What the app tutorial',
+    link: '/tutorial',
+    icon: Icons.generating_tokens_outlined,
+  ),
 ];
