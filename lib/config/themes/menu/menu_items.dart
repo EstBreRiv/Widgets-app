@@ -67,4 +67,28 @@ const appMenuItems = <MenuItems>[
     link: '/tutorial',
     icon: Icons.generating_tokens_outlined,
   ),
+
+  
+  MenuItems(
+    title: 'Infinite Scroll',
+    subTile: 'Watch infinite pictures',
+    link: '/infinitescroll',
+    icon: Icons.all_inclusive_outlined,
+  ),
+
+
+  MenuItems(
+    title: 'Counter Screen',
+    subTile: 'Touch the button to add a number',
+    link: '/counter',
+    icon: Icons.add,
+  ),
+
+
+  MenuItems(
+    title: 'Theme changer',
+    subTile: 'Select your favorite theme',
+    link: '/theme-changer',
+    icon: Icons.color_lens,
+  ),
 ];
